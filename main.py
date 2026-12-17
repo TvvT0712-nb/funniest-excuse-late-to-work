@@ -1,4 +1,7 @@
-"""Write one line: the funniest excuse for being late to work."""
+"""Funniest Excuse: one line for being late to work, shortcut edition.
+
+The gag: a five-minute shortcut that accidentally enters a charity race.
+"""
 
 import os
 
